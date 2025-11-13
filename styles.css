@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f0f0;
+}
+
+#products {
+  list-style-type: none;
+  margin: 20px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 15px;
+}
+
+#products li {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 5px;
+  height: 350px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column-reverse;
+  text-align: center;
+}
+
+#products li img {
+  width: 200px;
+  height: auto;
+  margin-left: 10px;
+  vertical-align: middle;
+}
